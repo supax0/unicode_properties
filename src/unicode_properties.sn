@@ -1,0 +1,13 @@
+// Properties of single characters, UAX #44 (Unicode 18.0.0): the general category, the script, how a letter joins the ones
+// beside it, and the mirror of a character in right-to-left text.
+
+module bidi_mirroring { ar: انعكاس_الاتجاه };
+module general_category { ar: الفئة_العامة };
+module joining_type { ar: نوع_الوصل };
+module script { ar: نظام_الكتابة };
+module tables { ar: جداول };
+
+عام استورد خصائص_يونيكود.الفئة_العامة;
+عام استورد خصائص_يونيكود.انعكاس_الاتجاه;
+عام استورد خصائص_يونيكود.نظام_الكتابة;
+عام استورد خصائص_يونيكود.نوع_الوصل;

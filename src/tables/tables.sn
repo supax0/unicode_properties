@@ -1,0 +1,7 @@
+// The tables of the package, one module for each property.
+
+module bidi_mirroring { ar: انعكاس_الاتجاه };
+module general_category { ar: الفئة_العامة };
+module joining_type { ar: نوع_الوصل };
+module lookup { ar: بحث };
+module script { ar: نظام_الكتابة };
